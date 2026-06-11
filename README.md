@@ -1,1 +1,2 @@
-# Myself
+# An Introduction to Me
+I am Muhammad Atif, hailing from a city surrounded with snowcapped mountains in the northern areas of Pakistan - SKARDU. I recently graduated from NUST, Islamabad with an Electrical Engineering degree. 4 years at NUST were a challenging and demanding journey, filled with countless deadlines, sleepless nights, and valuable experiences that shaped me personally and professionally.
